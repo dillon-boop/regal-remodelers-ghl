@@ -376,8 +376,9 @@
     {
       "name": "elfsight-platform.js",
       "url": "https://elfsightcdn.com/platform.js",
-      "downloaded": false,
-      "error": "HTTPError"
+      "bytes": 33926,
+      "sha256": "e9543574222cba79c19d99c6f8c3f5b648b9e508d71c442c51e3563aa603010f",
+      "use": "Reference snapshot only; production continues using provider URL and live services."
     },
     {
       "name": "google-ads-gtag.js",
