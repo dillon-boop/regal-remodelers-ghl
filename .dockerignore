@@ -1,0 +1,11 @@
+node_modules
+.git
+.env
+.env.*
+!.env.example
+.manus*
+reference
+portable-site
+ghl/generated
+ghl/asset-urls.json
+export-validation.json

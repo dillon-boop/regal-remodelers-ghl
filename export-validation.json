@@ -1,0 +1,13 @@
+{
+  "typescript": "passed",
+  "offlineTestsPassed": 498,
+  "liveTestsSkipped": 11,
+  "productionBuild": "passed",
+  "isolatedHttpRoutes": "11 route states plus unknown 404, asset, robots, sitemap and CORS preflight passed",
+  "downloadedImages": 32,
+  "downloadedFontFiles": 16,
+  "assetSha256Verification": "passed",
+  "ghlStatus": "setup draft; not published or verified in GHL builder",
+  "originalManagedSiteChanged": false,
+  "secretsOrLeadRecordsIncluded": false
+}

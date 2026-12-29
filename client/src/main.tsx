@@ -1,0 +1,59 @@
+import { trpc, trpcClient } from "@/lib/trpc";
+import { UNAUTHED_ERR_MSG } from '@shared/const';
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { TRPCClientError } from "@trpc/client";
+import { createRoot } from "react-dom/client";
+import App from "./App";
+import { startLogin } from "./const";
+import "./index.css";
+
+const queryClient = new QueryClient();
+
+const redirectToLoginIfUnauthorized = (error: unknown) => {
+  if (!(error instanceof TRPCClientError)) return;
+  if (typeof window === "undefined") return;
+
+  const isUnauthorized = error.message === UNAUTHED_ERR_MSG;
+
+  if (!isUnauthorized) return;
+
+  startLogin();
+};
+
+queryClient.getQueryCache().subscribe(event => {
+  if (event.type === "updated" && event.action.type === "error") {
+    const error = event.query.state.error;
+    redirectToLoginIfUnauthorized(error);
+    console.error("[API Query Error]", error);
+  }
+});
+
+queryClient.getMutationCache().subscribe(event => {
+  if (event.type === "updated" && event.action.type === "error") {
+    const error = event.mutation.state.error;
+    redirectToLoginIfUnauthorized(error);
+    console.error("[API Mutation Error]", error);
+  }
+});
+
+
+
+function mountRegalWebsite() {
+  const element = document.getElementById("regal-remodelers-root");
+  if (!element || element.dataset.regalMounted === "true") return;
+  element.dataset.regalMounted = "true";
+  createRoot(element).render(
+  <trpc.Provider client={trpcClient} queryClient={queryClient}>
+    <QueryClientProvider client={queryClient}>
+      <App />
+    </QueryClientProvider>
+  </trpc.Provider>
+);
+}
+
+document.addEventListener("hydrationDone", mountRegalWebsite);
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", () => setTimeout(mountRegalWebsite, 250), { once: true });
+} else {
+  setTimeout(mountRegalWebsite, 250);
+}

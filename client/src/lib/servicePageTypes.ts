@@ -1,0 +1,30 @@
+import type { LeadSource } from "@shared/leadPayload";
+
+export type ServicePageConfig = {
+  slug: "sunrooms" | "room-additions" | "flooring";
+  source: LeadSource;
+  serviceName: string;
+  title: string;
+  description: string;
+  headline: string;
+  headlineAccent: string;
+  heroCopy: string;
+  image: string;
+  imageAlt: string;
+  introEyebrow: string;
+  introHeading: string;
+  introAccent: string;
+  introCopy: string;
+  projectLabel: string;
+  projectOptions: readonly string[];
+  detailsPlaceholder: string;
+  inclusionsHeading: string;
+  inclusionsAccent: string;
+  inclusionsCopy: string;
+  inclusions: readonly { title: string; copy: string }[];
+  steps: readonly { title: string; copy: string }[];
+  faqs: readonly { question: string; answer: string }[];
+  estimateHeading: string;
+  estimateAccent: string;
+  estimateCopy: string;
+};

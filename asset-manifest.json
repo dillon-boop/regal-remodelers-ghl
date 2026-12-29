@@ -1,0 +1,400 @@
+{
+  "exportedFromCheckpoint": "b26f5b2e756453c16d493721c2dc385d33a41473",
+  "images": [
+    {
+      "originalPath": "/manus-storage/1after_539ee655.webp",
+      "localPath": "client/public/assets/media/1after_539ee655.webp",
+      "publicPath": "/assets/media/1after_539ee655.webp",
+      "bytes": 98884,
+      "sha256": "f95eabc543171ec52a8d5869d02d8b11b299e46a94ea5c6f720443ce733e607d",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/1before_40bb2bbf.webp",
+      "localPath": "client/public/assets/media/1before_40bb2bbf.webp",
+      "publicPath": "/assets/media/1before_40bb2bbf.webp",
+      "bytes": 155014,
+      "sha256": "0cbc5af89d315ea97aa847dbdb326fe1dcecca9f18a8cbc50315580a942ffa5d",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/2after_3a35e8dd.webp",
+      "localPath": "client/public/assets/media/2after_3a35e8dd.webp",
+      "publicPath": "/assets/media/2after_3a35e8dd.webp",
+      "bytes": 140572,
+      "sha256": "4be617c2dcb9863815da4c700d98d0df964d611413d81323d1c9661479cf1031",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/2before_366fb53e.webp",
+      "localPath": "client/public/assets/media/2before_366fb53e.webp",
+      "publicPath": "/assets/media/2before_366fb53e.webp",
+      "bytes": 184736,
+      "sha256": "a2dce171c8a8257a051a1c093c2b04d9fd1a9596000e8bd765163f2038b52244",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/3after_10268e2e.webp",
+      "localPath": "client/public/assets/media/3after_10268e2e.webp",
+      "publicPath": "/assets/media/3after_10268e2e.webp",
+      "bytes": 127552,
+      "sha256": "ceadddcf8990dbb382f3194a2d382de77e1881c65f79fd7777820e63ac156684",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/3before_e06be35d.webp",
+      "localPath": "client/public/assets/media/3before_e06be35d.webp",
+      "publicPath": "/assets/media/3before_e06be35d.webp",
+      "bytes": 229040,
+      "sha256": "5643d9b3faec17dd9d662716c1acbdffce756bcbd6bfff07013d3a304e41da01",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/4after_64fda4fc.webp",
+      "localPath": "client/public/assets/media/4after_64fda4fc.webp",
+      "publicPath": "/assets/media/4after_64fda4fc.webp",
+      "bytes": 98400,
+      "sha256": "3efe93e1d5ed85f815818868cc3d842bbcfcb2b5bc2bbb51af7e6b855521e2a3",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/4before_cd864a98.webp",
+      "localPath": "client/public/assets/media/4before_cd864a98.webp",
+      "publicPath": "/assets/media/4before_cd864a98.webp",
+      "bytes": 227576,
+      "sha256": "a7427fa873c41ae0e7d5bde8423e94aed65e3bad5dc94393b995bb1fd1716ae6",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/5after_02b0e919.webp",
+      "localPath": "client/public/assets/media/5after_02b0e919.webp",
+      "publicPath": "/assets/media/5after_02b0e919.webp",
+      "bytes": 85168,
+      "sha256": "2cada9a15ed8816d0669ac3fc7cdca3c42a1e313c4bc9247092499befa6fd590",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/5before_b6f10fe2.webp",
+      "localPath": "client/public/assets/media/5before_b6f10fe2.webp",
+      "publicPath": "/assets/media/5before_b6f10fe2.webp",
+      "bytes": 240600,
+      "sha256": "229278e5a4dbe2a2f3cdbd3885389021c212c8d60b98bc3e559ab44f3ff19da7",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/6after_9080b3c1.webp",
+      "localPath": "client/public/assets/media/6after_9080b3c1.webp",
+      "publicPath": "/assets/media/6after_9080b3c1.webp",
+      "bytes": 157066,
+      "sha256": "6e8580e1ccea4ca50ef562e434658ebd01daf20c708501a36d8b4d110058ead6",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/6before_5a600252.webp",
+      "localPath": "client/public/assets/media/6before_5a600252.webp",
+      "publicPath": "/assets/media/6before_5a600252.webp",
+      "bytes": 125284,
+      "sha256": "6f438c3e67e55c36b5f946c62c5f370996b568d0f151c015f1549a2dbd144785",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/7after_56dee190.webp",
+      "localPath": "client/public/assets/media/7after_56dee190.webp",
+      "publicPath": "/assets/media/7after_56dee190.webp",
+      "bytes": 138574,
+      "sha256": "c5a994f398fea4cfb538c25e8246dc629dc2972669d458724dbcf79211b585ac",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/7before_f9cd442e.webp",
+      "localPath": "client/public/assets/media/7before_f9cd442e.webp",
+      "publicPath": "/assets/media/7before_f9cd442e.webp",
+      "bytes": 217028,
+      "sha256": "7c4371ff2c201f0edb37ad758b0cfe504c7c56b00e5b3dd501807a92f7a93484",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/Bath-A-afterpng_c9a597cb_c0822093.webp",
+      "localPath": "client/public/assets/media/Bath-A-afterpng_c9a597cb_c0822093.webp",
+      "publicPath": "/assets/media/Bath-A-afterpng_c9a597cb_c0822093.webp",
+      "bytes": 67360,
+      "sha256": "4c1ba00b9113aa1adcd2e6769bf8ec7eb60fb3f15bc790a06609d9626c10a83d",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/Bath-A-before_a243f524_6d99a080.webp",
+      "localPath": "client/public/assets/media/Bath-A-before_a243f524_6d99a080.webp",
+      "publicPath": "/assets/media/Bath-A-before_a243f524_6d99a080.webp",
+      "bytes": 164248,
+      "sha256": "61a8291953f923f3c785b9a4c11e90dcbd263945c1c1f513e28d3e433b0df063",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/Bath-B-before_5f77f463_13812614.webp",
+      "localPath": "client/public/assets/media/Bath-B-before_5f77f463_13812614.webp",
+      "publicPath": "/assets/media/Bath-B-before_5f77f463_13812614.webp",
+      "bytes": 141170,
+      "sha256": "3aeadb217a3974ea19676c46e9a70729e03b07b48c84eb6ec2668719ac9bc7a5",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/Bath-C-before_615267a1_f39816d2.webp",
+      "localPath": "client/public/assets/media/Bath-C-before_615267a1_f39816d2.webp",
+      "publicPath": "/assets/media/Bath-C-before_615267a1_f39816d2.webp",
+      "bytes": 155104,
+      "sha256": "b1443d44df91d9ff7f72032e33c9feba3c1456dd767127a3aa5e92aaff7b9d34",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/bath-b-after_0c88fb5f_c6d2a975.webp",
+      "localPath": "client/public/assets/media/bath-b-after_0c88fb5f_c6d2a975.webp",
+      "publicPath": "/assets/media/bath-b-after_0c88fb5f_c6d2a975.webp",
+      "bytes": 106864,
+      "sha256": "908a6842840d40f063b579608cf09e3dd02b380b85c00953d8910e728bf15d2a",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/bath-c-after_0c6349d3_cb4c9dc6.webp",
+      "localPath": "client/public/assets/media/bath-c-after_0c6349d3_cb4c9dc6.webp",
+      "publicPath": "/assets/media/bath-c-after_0c6349d3_cb4c9dc6.webp",
+      "bytes": 94842,
+      "sha256": "a6176ead67dfe0d4742a35d6ec77f9b27a4677752e86b5e9209eedc5b5ee50f3",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/bath-e-after_1b07b5a2_b3978f2b.webp",
+      "localPath": "client/public/assets/media/bath-e-after_1b07b5a2_b3978f2b.webp",
+      "publicPath": "/assets/media/bath-e-after_1b07b5a2_b3978f2b.webp",
+      "bytes": 136938,
+      "sha256": "24b1c2c870264fdf6a68c28af5b04fa80ae8493d0b9bc201170361f67f7df07e",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/bath-e-before_a799b8a9_e684d391.webp",
+      "localPath": "client/public/assets/media/bath-e-before_a799b8a9_e684d391.webp",
+      "publicPath": "/assets/media/bath-e-before_a799b8a9_e684d391.webp",
+      "bytes": 201962,
+      "sha256": "39797d9877d8f5dd2c6db50055510f7a1c4325c33fa714a949e0b402f20daec7",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/bath-f-after_91911f22_344dad73.webp",
+      "localPath": "client/public/assets/media/bath-f-after_91911f22_344dad73.webp",
+      "publicPath": "/assets/media/bath-f-after_91911f22_344dad73.webp",
+      "bytes": 78706,
+      "sha256": "da1d1e19662e3f087956ea7f843761bb1fd096fc681d57e04e25dbdb814e351e",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/bath-f-before_f905540a_d27be82c.webp",
+      "localPath": "client/public/assets/media/bath-f-before_f905540a_d27be82c.webp",
+      "publicPath": "/assets/media/bath-f-before_f905540a_d27be82c.webp",
+      "bytes": 143270,
+      "sha256": "eff5df72fb20ae2a1fc5809f69ba519688989b90297cdc829e49f587fd87dea2",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/regal-bathroom_e7e5194b.jpg",
+      "localPath": "client/public/assets/media/regal-bathroom_e7e5194b.jpg",
+      "publicPath": "/assets/media/regal-bathroom_e7e5194b.jpg",
+      "bytes": 4936193,
+      "sha256": "e474226c5072c17e19806bc0c1302a026221b1c14ec1c1b6dd580b864e2e5b4c",
+      "contentType": "image/jpeg"
+    },
+    {
+      "originalPath": "/manus-storage/regal-construction-emblem-bw_70e236ef.png",
+      "localPath": "client/public/assets/media/regal-construction-emblem-bw_70e236ef.png",
+      "publicPath": "/assets/media/regal-construction-emblem-bw_70e236ef.png",
+      "bytes": 741723,
+      "sha256": "82aa4b5ebce9c02acb246ffe08befcdf2df6769713228f7f45a5760c1487b832",
+      "contentType": "image/png"
+    },
+    {
+      "originalPath": "/manus-storage/regal-consultation_d034ea60.jpg",
+      "localPath": "client/public/assets/media/regal-consultation_d034ea60.jpg",
+      "publicPath": "/assets/media/regal-consultation_d034ea60.jpg",
+      "bytes": 4903040,
+      "sha256": "8d8d05ab63c2ef0dd2bc36ef9414ba68c20054acc8ade8bb1081f8f62c220f4a",
+      "contentType": "image/jpeg"
+    },
+    {
+      "originalPath": "/manus-storage/regal-flooring-inspiration_c3985e74.webp",
+      "localPath": "client/public/assets/media/regal-flooring-inspiration_c3985e74.webp",
+      "publicPath": "/assets/media/regal-flooring-inspiration_c3985e74.webp",
+      "bytes": 214164,
+      "sha256": "dec1e57d746f33dbedb866108ec3a3151828acfe4e34bdfab4af6b291b52c463",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/regal-hero-kitchen_b10a6be8.jpg",
+      "localPath": "client/public/assets/media/regal-hero-kitchen_b10a6be8.jpg",
+      "publicPath": "/assets/media/regal-hero-kitchen_b10a6be8.jpg",
+      "bytes": 4462542,
+      "sha256": "8cc84b072a11cc30f5a4d493bc1ff2bae1ad90f3a5e4dc011d015cd71b7906a7",
+      "contentType": "image/jpeg"
+    },
+    {
+      "originalPath": "/manus-storage/regal-kitchen_3ee652a7.jpg",
+      "localPath": "client/public/assets/media/regal-kitchen_3ee652a7.jpg",
+      "publicPath": "/assets/media/regal-kitchen_3ee652a7.jpg",
+      "bytes": 4809604,
+      "sha256": "830d77009c258bc5e1eddc0821725f9e7be264da089ff392f8309579d740bd41",
+      "contentType": "image/jpeg"
+    },
+    {
+      "originalPath": "/manus-storage/regal-room-addition-inspiration_cccdaed9.webp",
+      "localPath": "client/public/assets/media/regal-room-addition-inspiration_cccdaed9.webp",
+      "publicPath": "/assets/media/regal-room-addition-inspiration_cccdaed9.webp",
+      "bytes": 204216,
+      "sha256": "b4f7e61d4e83bda7fe49a805a994105b6bfc742d0323ef437bf922691fe69c8c",
+      "contentType": "image/webp"
+    },
+    {
+      "originalPath": "/manus-storage/regal-sunroom-inspiration_69c6be69.webp",
+      "localPath": "client/public/assets/media/regal-sunroom-inspiration_69c6be69.webp",
+      "publicPath": "/assets/media/regal-sunroom-inspiration_69c6be69.webp",
+      "bytes": 347514,
+      "sha256": "ec7a4539968c80e5f015eac3eebbd8a8fc866e2e08398c7645b2083e23f6b092",
+      "contentType": "image/webp"
+    }
+  ],
+  "fonts": [
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYp3tKky2F7i6C.woff2",
+      "localPath": "client/public/assets/fonts/font-01.woff2",
+      "publicPath": "/assets/fonts/font-01.woff2",
+      "bytes": 33740,
+      "sha256": "9dc38267bdee93a653200ef3c1e8060e3f1399073432c415c683b419d3b50464"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYpHtKky2F7i6C.woff2",
+      "localPath": "client/public/assets/fonts/font-02.woff2",
+      "publicPath": "/assets/fonts/font-02.woff2",
+      "bytes": 23408,
+      "sha256": "d04439363ec805132dc6c6e6a925f76efe17646f9811af8e10e218ea3dba5335"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYpntKky2F7i6C.woff2",
+      "localPath": "client/public/assets/fonts/font-03.woff2",
+      "publicPath": "/assets/fonts/font-03.woff2",
+      "bytes": 11264,
+      "sha256": "826f73ca737feec0eb1004808629973d6b611fddc2bd2a689b5fe331f6be6427"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2",
+      "localPath": "client/public/assets/fonts/font-04.woff2",
+      "publicPath": "/assets/fonts/font-04.woff2",
+      "bytes": 37776,
+      "sha256": "5d618c462b7a5b74f442e1548880086af71764d9cc7d35c16ab45353da934621"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYrXtKky2F7i6C.woff2",
+      "localPath": "client/public/assets/fonts/font-05.woff2",
+      "publicPath": "/assets/fonts/font-05.woff2",
+      "bytes": 21132,
+      "sha256": "d81372bae1f872f1418c0b7eb412f8a92a156a950fda8d2383701c75d38969df"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd58jD-h9M8A_6pUKz9ugk.woff2",
+      "localPath": "client/public/assets/fonts/font-06.woff2",
+      "publicPath": "/assets/fonts/font-06.woff2",
+      "bytes": 6816,
+      "sha256": "c2cb6a2a94fe18decdeb820164a6fcafb6a4e8fb865325360107f4a7328a1f3b"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd58jD-hdM8A_6pUKz9ugk.woff2",
+      "localPath": "client/public/assets/fonts/font-07.woff2",
+      "publicPath": "/assets/fonts/font-07.woff2",
+      "bytes": 14764,
+      "sha256": "2f40f754cf7dd1a58efae62c2dc83a91d7bd74e3d6072a066b46f6e62978b64a"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd58jD-htM8A_6pUKz9ugk.woff2",
+      "localPath": "client/public/assets/fonts/font-08.woff2",
+      "publicPath": "/assets/fonts/font-08.woff2",
+      "bytes": 20280,
+      "sha256": "550e19a8a021b89c7c279d1bf33aec3d30f254f3bf59cb9d913696841d689942"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd58jD-iNM8A_6pUKz9.woff2",
+      "localPath": "client/public/assets/fonts/font-09.woff2",
+      "publicPath": "/assets/fonts/font-09.woff2",
+      "bytes": 23660,
+      "sha256": "c80b489f34b4bb27a716682b8f8a5c3efec50fb8156e1088a43ed206003b6951"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd58jD-jNM8A_6pUKz9ugk.woff2",
+      "localPath": "client/public/assets/fonts/font-10.woff2",
+      "publicPath": "/assets/fonts/font-10.woff2",
+      "bytes": 12736,
+      "sha256": "146e434a788515292ebaaa51aa0b7bf607bd48a3d76d17189d597789b6416a18"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSvfedN62Zw.woff2",
+      "localPath": "client/public/assets/fonts/font-11.woff2",
+      "publicPath": "/assets/fonts/font-11.woff2",
+      "bytes": 14368,
+      "sha256": "93bef303b8220d2f59dbe8db119891c9f38d94f48a26d373c28256fb2b50cba7"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSvfedN62Zw.woff2",
+      "localPath": "client/public/assets/fonts/font-12.woff2",
+      "publicPath": "/assets/fonts/font-12.woff2",
+      "bytes": 9308,
+      "sha256": "6b478f45d63e18352735fd427e92ae4704800a998ec3337c01b59e4f6ef87d44"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+      "localPath": "client/public/assets/fonts/font-13.woff2",
+      "publicPath": "/assets/fonts/font-13.woff2",
+      "bytes": 24436,
+      "sha256": "8bd97e6bbbc1f602a8f791530eed1064c9a357d5731bbc76e3fc587fb068728f"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggixSvfedN62Zw.woff2",
+      "localPath": "client/public/assets/fonts/font-14.woff2",
+      "publicPath": "/assets/fonts/font-14.woff2",
+      "bytes": 8356,
+      "sha256": "ddbf28cebf2fbbf800d307f020689bed6d1a96c5a22aed50fee23bf7de80d0f1"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2",
+      "localPath": "client/public/assets/fonts/font-15.woff2",
+      "publicPath": "/assets/fonts/font-15.woff2",
+      "bytes": 15212,
+      "sha256": "27eccb1f8944bc26f6511601bac9284786feb5e5bbb0c8035ff09ac63aaf7c52"
+    },
+    {
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSvfedN62Zw.woff2",
+      "localPath": "client/public/assets/fonts/font-16.woff2",
+      "publicPath": "/assets/fonts/font-16.woff2",
+      "bytes": 2584,
+      "sha256": "347c589d57130c68f9829c2cd24969eed590328078ff921ca6000a56e5a2cc84"
+    }
+  ],
+  "thirdPartySnapshots": [
+    {
+      "name": "elfsight-platform.js",
+      "url": "https://elfsightcdn.com/platform.js",
+      "downloaded": false,
+      "error": "HTTPError"
+    },
+    {
+      "name": "google-ads-gtag.js",
+      "url": "https://www.googletagmanager.com/gtag/js?id=AW-11420410382",
+      "bytes": 509155,
+      "sha256": "24faa494b01ebd912451a8babf606b0f49333d980de08b9b0a5e352cce84a52e",
+      "use": "Reference snapshot only; production continues using provider URL and live services."
+    }
+  ],
+  "liveServices": [
+    "Google Maps iframe and map imagery",
+    "Elfsight live reviews, profile photos and provider-loaded dependencies",
+    "Google Ads network, conversions and provider-loaded scripts"
+  ],
+  "notes": [
+    "All 32 first-party image URLs referenced by application/SEO source are downloaded.",
+    "No browser used, no lead data or runtime credential values exported.",
+    "Dynamic third-party media is not a self-contained offline copy."
+  ]
+}

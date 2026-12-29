@@ -1,0 +1,136 @@
+<!-- Paste once into this page's head tracking/code area. If native HighLevel SEO fields already emit title/meta/canonical, set those fields from pages.json instead of duplicating these tags; retain the schema and shared scripts exactly once. -->
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#11110f">
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11420410382"></script>
+<script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'AW-11420410382');
+    </script>
+<script id="regal-click-to-call-conversion">
+      function gtag_report_conversion(url) {
+        var callback = function () {
+          if (typeof(url) != 'undefined') {
+            window.location = url;
+          }
+        };
+        gtag('event', 'conversion', {
+          'send_to': 'AW-11420410382/fKGICLDIpp0dEI7E1sUq',
+          'value': 1.0,
+          'currency': 'USD',
+          'event_callback': callback
+        });
+        return false;
+      }
+
+      // One delegated listener covers existing and client-side-rendered phone links.
+      // Do not prevent navigation or wait for Ads: opening the dialer stays immediate.
+      document.addEventListener('click', function (event) {
+        var target = event.target;
+        var element = target && (target.nodeType === 1 ? target : target.parentElement);
+        var link = element && typeof element.closest === 'function' ? element.closest('a[href]') : null;
+        if (!link || !/^tel:/i.test((link.getAttribute('href') || '').trim()) ||
+            event.defaultPrevented || (typeof event.button === 'number' && event.button !== 0) ||
+            event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        if (typeof gtag === 'function') {
+          try {
+            // No URL argument: native telephone navigation retains the user gesture.
+            gtag_report_conversion();
+          } catch (error) {
+            // Unavailable tracking must never stop someone from calling our office.
+          }
+        }
+      });
+    </script>
+<script id="regal-resize-observer-frame">
+      // Run before async widgets and React can capture ResizeObserver.
+      // Defer layout-changing callbacks out of the native resize delivery loop:
+      // https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver#observation_errors
+      (() => {
+        const NativeResizeObserver = window.ResizeObserver;
+        const marker = Symbol.for("regal.resize-observer.frame-batched");
+        if (typeof NativeResizeObserver !== "function" ||
+            typeof window.requestAnimationFrame !== "function" ||
+            typeof window.cancelAnimationFrame !== "function" ||
+            NativeResizeObserver[marker]) return;
+
+        class FrameResizeObserver extends NativeResizeObserver {
+          #targets = new Set();
+          #pending = new Map();
+          #frame = null;
+          #callback;
+
+          constructor(callback) {
+            if (typeof callback !== "function") {
+              throw new TypeError("ResizeObserver callback must be a function");
+            }
+            super((entries) => {
+              for (const entry of entries) {
+                if (this.#targets.has(entry.target)) {
+                  this.#pending.set(entry.target, entry);
+                }
+              }
+              if (this.#pending.size === 0 || this.#frame !== null) return;
+              this.#frame = window.requestAnimationFrame(() => {
+                this.#frame = null;
+                const latestEntries = Array.from(this.#pending.values());
+                this.#pending.clear();
+                if (latestEntries.length) {
+                  this.#callback.call(this, latestEntries, this);
+                }
+              });
+            });
+            this.#callback = callback;
+          }
+
+          observe(target, options) {
+            super.observe(target, options);
+            this.#targets.add(target);
+          }
+
+          unobserve(target) {
+            super.unobserve(target);
+            this.#targets.delete(target);
+            this.#pending.delete(target);
+            if (this.#pending.size === 0 && this.#frame !== null) {
+              window.cancelAnimationFrame(this.#frame);
+              this.#frame = null;
+            }
+          }
+
+          disconnect() {
+            super.disconnect();
+            this.#targets.clear();
+            this.#pending.clear();
+            if (this.#frame !== null) {
+              window.cancelAnimationFrame(this.#frame);
+              this.#frame = null;
+            }
+          }
+        }
+
+        Object.defineProperty(FrameResizeObserver, marker, { value: true });
+        window.ResizeObserver = FrameResizeObserver;
+      })();
+    </script>
+<script src="https://elfsightcdn.com/platform.js" async></script>
+
+    <title>Home Remodeling Financing | Regal Remodelers</title>
+    <meta name="description" content="Explore home remodeling financing with Regal Remodelers in Baton Rouge and New Orleans. Financing is subject to credit approval and lender terms." />
+    <meta name="keywords" content="home remodeling financing, kitchen remodeling financing, bathroom remodeling financing, room addition financing, Baton Rouge remodeling financing, New Orleans remodeling financing" />
+    <link rel="canonical" href="https://www.regalremodelersllc.com/financing" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Home Remodeling Financing | Regal Remodelers" />
+    <meta property="og:description" content="Explore home remodeling financing with Regal Remodelers in Baton Rouge and New Orleans. Financing is subject to credit approval and lender terms." />
+    <meta property="og:url" content="https://www.regalremodelersllc.com/financing" />
+    <meta property="og:image" content="https://assets-not-configured.invalid/assets/media/7after_56dee190.webp" />
+    <meta property="og:image:alt" content="Kitchen 07 after remodeling" />
+    <meta property="og:site_name" content="Regal Remodelers" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Home Remodeling Financing | Regal Remodelers" />
+    <meta name="twitter:description" content="Explore home remodeling financing with Regal Remodelers in Baton Rouge and New Orleans. Financing is subject to credit approval and lender terms." />
+    <meta name="twitter:image" content="https://assets-not-configured.invalid/assets/media/7after_56dee190.webp" />
+    <meta name="twitter:image:alt" content="Kitchen 07 after remodeling" />
+    <script id="regal-seo-schema" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HomeAndConstructionBusiness","@id":"https://www.regalremodelersllc.com/#business","name":"Regal Remodelers","url":"https://www.regalremodelersllc.com/","telephone":"+12258103388","logo":"https://assets-not-configured.invalid/assets/media/regal-construction-emblem-bw_70e236ef.png","image":"https://assets-not-configured.invalid/assets/media/regal-hero-kitchen_b10a6be8.jpg","address":{"@type":"PostalAddress","streetAddress":"11636 Industriplex Blvd","addressLocality":"Baton Rouge","addressRegion":"LA","postalCode":"70809","addressCountry":"US"},"areaServed":[{"@type":"City","name":"Baton Rouge"},{"@type":"City","name":"New Orleans"},{"@type":"City","name":"Laplace"},{"@type":"City","name":"Denham Springs"},{"@type":"City","name":"Gonzales"},{"@type":"City","name":"Prairieville"}],"sameAs":["https://www.google.com/maps/place/Regal+Remodelers/data=!4m2!3m1!1s0x0:0x4f800e435defd3f4"]},{"@type":"WebSite","@id":"https://www.regalremodelersllc.com/#website","url":"https://www.regalremodelersllc.com/","name":"Regal Remodelers","publisher":{"@id":"https://www.regalremodelersllc.com/#business"},"inLanguage":"en-US"},{"@type":"WebPage","@id":"https://www.regalremodelersllc.com/financing#webpage","url":"https://www.regalremodelersllc.com/financing","name":"Home Remodeling Financing | Regal Remodelers","description":"Explore home remodeling financing with Regal Remodelers in Baton Rouge and New Orleans. Financing is subject to credit approval and lender terms.","isPartOf":{"@id":"https://www.regalremodelersllc.com/#website"},"about":{"@id":"https://www.regalremodelersllc.com/#business"},"inLanguage":"en-US"}]}</script>
